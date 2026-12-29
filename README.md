@@ -15,8 +15,8 @@ My objective is to begin a career in cybersecurity where I can apply my technica
 | Windows Event Monitoring and Analysis (Sysmon)            | [SOC Lab – Incident Response](https://github.com/yyohanksor/soc-lab-incident-response) |
 | Security Incident Investigation and C2 Activity Analysis  | [SOC Lab – Incident Response](https://github.com/yyohanksor/soc-lab-incident-response) |
 | Incident Response, Threat Containment, and Documentation  | [SOC Lab – Incident Response](https://github.com/yyohanksor/soc-lab-incident-response) |
-| Network Traffic Analysis and Packet Inspection (Wireshark)| [SOC Lab – Incident Response](https://github.com/yyohanksor/soc-lab-incident-response) |
-| TCP/IP, DNS, Ports, and Network Protocols                 | [SOC Lab – Incident Response](https://github.com/yyohanksor/soc-lab-incident-response) |
+| Network Traffic Analysis and Packet Inspection (Wireshark)|  TryHackMe – SOC Level 1                                                               |
+| TCP/IP, DNS, Ports, and Network Protocols                 |  TryHackMe – SOC Level 1                                                               |
 
 
 ## Tools
